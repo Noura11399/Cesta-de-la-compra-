@@ -64,5 +64,3 @@ Los datos de precios suman **1.004.178 registros**, con 705 productos.
 - Las subidas en moneda local incluyen el efecto de la inflación.
 
 ---
-
-✍️ Proyecto de [Noura11399](https://github.com/Noura11399)
